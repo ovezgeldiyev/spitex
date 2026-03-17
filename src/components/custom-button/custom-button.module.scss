@@ -1,0 +1,41 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.button {
+  font-family: var(--main-font);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 21px;
+  text-align: center;
+  justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 24px;
+  box-sizing: border-box;
+  cursor: pointer;
+  border-radius: 6px;
+  @include transition;
+  &:hover {
+    opacity: 0.8;
+  }
+  &.primary {
+    color: var(--white);
+    background: var(--primary);
+    &:hover {
+      opacity: 1;
+      background: var(--secondary);
+    }
+  }
+  &:disabled {
+    pointer-events: none;
+    opacity: 0.6;
+  }
+  svg {
+    width: 10px;
+    height: 10px;
+    margin-left: 10px;
+  }
+  span {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+}

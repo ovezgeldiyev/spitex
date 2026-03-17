@@ -1,0 +1,110 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+@use "@/assets/css/components/1-main/variables.scss" as *;
+.select {
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  &.active {
+    z-index: 3;
+    .select {
+      &__selected {
+        border: 1px solid var(--primary);
+        svg {
+          transform: translateY(-50%) rotate(-180deg);
+          color: var(--primary);
+          opacity: 1;
+        }
+      }
+    }
+  }
+  &__outer {
+    & > p {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--black);
+      margin-bottom: 5px;
+    }
+  }
+  &__selected {
+    position: relative;
+    font-family: var(--main-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    color: var(--black);
+    padding: 10px 20px;
+    background: var(--white);
+    border: 1px solid #9daeb3;
+    border-radius: 5px;
+    transition: 0.3s ease;
+    @include ellipsis(1);
+    &:hover {
+      svg {
+        color: #0a0a0a;
+      }
+    }
+    span {
+      @include ellipsis(1);
+    }
+    svg {
+      position: absolute;
+      top: 50%;
+      color: var(--text-color);
+      right: 20px;
+      width: 24px;
+      height: 24px;
+      transform: translateY(-50%);
+      transition: 0.3s ease;
+    }
+  }
+  &__options {
+    width: 100%;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    border: 1px solid #9daeb3;
+    border-radius: 5px;
+    background: var(--white);
+    border-top: unset;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+  &__option {
+    padding: 10px 12px;
+    font-family: var(--main-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--main);
+    background: var(--white);
+    @include transition;
+    &:last-child {
+      border-bottom: unset;
+    }
+    &:hover {
+      color: var(--primary);
+    }
+    span {
+      @include ellipsis(1);
+    }
+  }
+}
+// 540px
+@include xsm-sm {
+  .select {
+    width: 100%;
+    &__outer {
+      & > p {
+        font-size: 14px;
+        line-height: 22px;
+      }
+    }
+    &__selected {
+      padding: 10px 16px;
+      svg {
+        right: 16px;
+      }
+    }
+  }
+}

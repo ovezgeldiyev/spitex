@@ -1,0 +1,264 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.contact {
+  padding: 75px 0 130px;
+  &.big {
+    padding: 102px 0 132px;
+  }
+  &.light {
+    padding: 100px 0 134px;
+    .contact {
+      &__inner {
+        &-main {
+          background: #e8f3eb;
+        }
+      }
+    }
+    .info {
+      &Item {
+        span {
+          color: var(--black);
+        }
+      }
+    }
+    .form {
+      &__foot {
+        button {
+          background: var(--main) !important;
+          &:hover {
+            background: var(--black) !important;
+          }
+        }
+      }
+    }
+  }
+  &__inner {
+    &-title {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    &-main {
+      border-radius: 10px;
+      background: #e0ebee;
+      padding: 60px 100px 60px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+  }
+}
+.info {
+  width: calc(55% - 15px);
+  max-width: 477px;
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 -15px 50px;
+  }
+  &__logos {
+    display: flex;
+  }
+  &Logo {
+    width: 110px;
+    display: flex;
+    margin-right: 40px;
+    &:last-child {
+      margin: 0;
+    }
+    img {
+      width: 100%;
+    }
+  }
+  &Item {
+    width: calc(44% - 30px);
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    &:nth-child(even) {
+      width: calc(56% - 30px);
+    }
+    span {
+      width: 30px;
+      height: 30px;
+      display: flex;
+      color: var(--primary);
+      margin-bottom: 10px;
+      svg {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    h5 {
+      margin-bottom: 10px;
+      font-weight: 500;
+      color: var(--black);
+    }
+    p {
+      line-height: 150%;
+    }
+  }
+}
+.form {
+  width: calc(45% - 15px);
+  max-width: 400px;
+  &__title {
+    margin-bottom: 22px;
+    h5 {
+      font-weight: 500;
+      color: var(--black);
+    }
+  }
+  &__col {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+  }
+  &__input {
+    margin-bottom: 15px;
+    &:last-child {
+      margin: 0;
+    }
+  }
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  .contact {
+    padding: 75px 0 100px;
+    &.big {
+      padding: 80px 0 100px;
+    }
+    &.light {
+      padding: 80px 0 100px;
+    }
+    &__inner {
+      &-main {
+        padding: 60px 70px 60px 60px;
+      }
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .contact {
+    padding: 60px 0 80px;
+    &.big {
+      padding: 60px 0 80px;
+    }
+    &.light {
+      padding: 60px 0 80px;
+    }
+    &__inner {
+      &-main {
+        padding: 50px 40px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .contact {
+    padding: 50px 0 70px;
+    &.big {
+      padding: 50px 0 70px;
+    }
+    &.light {
+      padding: 50px 0 70px;
+    }
+    &__inner {
+      &-main {
+        padding: 40px 30px;
+      }
+    }
+  }
+  .info {
+    &__row {
+      margin: 0 -8px 30px;
+    }
+    &Logo {
+      width: 100px;
+      margin-right: 30px;
+    }
+    &Item {
+      margin: 8px;
+      width: calc(44% - 16px);
+      &:nth-child(even) {
+        width: calc(56% - 16px);
+      }
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .contact {
+    padding: 40px 0 60px;
+    &.big {
+      padding: 40px 0 60px;
+    }
+    &.light {
+      padding: 40px 0 60px;
+    }
+    &__inner {
+      &-main {
+        flex-direction: column;
+        padding: 30px 20px;
+      }
+    }
+  }
+  .info {
+    width: 100%;
+    max-width: unset;
+    margin-bottom: 30px;
+  }
+  .form {
+    width: 100%;
+    max-width: unset;
+  }
+}
+// 540px
+@include xsm-sm {
+  .contact {
+    padding: 35px 0 50px;
+    &.big {
+      padding: 35px 0 50px;
+    }
+    &.light {
+      padding: 35px 0 50px;
+    }
+    &__inner {
+      &-main {
+        padding: 24px 20px;
+      }
+    }
+  }
+  .info {
+    &__row {
+      flex-direction: column;
+      margin: 0 0 30px 0;
+    }
+    &Item {
+      width: 100% !important;
+      margin: 0 0 22px 0;
+      text-align: center;
+      align-items: center;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    &__logos {
+      justify-content: center;
+    }
+    &Logo {
+      margin-right: 20px;
+    }
+  }
+  .form {
+    &__title {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    &__col {
+      margin-bottom: 24px;
+    }
+  }
+}

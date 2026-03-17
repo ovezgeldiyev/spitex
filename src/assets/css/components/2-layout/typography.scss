@@ -1,0 +1,285 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+h1 {
+  font-family: var(--title-font);
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 60px;
+  color: var(--black);
+  &.sm {
+    font-size: 40px;
+    line-height: 53px;
+  }
+  &.ex {
+    font-size: 35px;
+    line-height: 47px;
+  }
+}
+h2 {
+  font-family: var(--title-font);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 53px;
+  color: var(--black);
+  &.sm {
+    font-size: 38px;
+    line-height: 51px;
+  }
+}
+h3 {
+  font-family: var(--title-font);
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 47px;
+  color: var(--black);
+}
+h4 {
+  font-family: var(--title-font);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 40px;
+  color: var(--black);
+  &.sm {
+    font-size: 25px;
+    line-height: 33px;
+  }
+}
+h5 {
+  font-family: var(--title-font);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 29px;
+  &.sm {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 27px;
+  }
+}
+h6 {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  &.title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: var(--black);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px 15px;
+    background: #d1dde5;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  &.sup {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 10px;
+  }
+}
+p {
+  &.big {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+  }
+  &.sm {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+  }
+}
+
+.main {
+  overflow: hidden;
+  padding-top: 91px;
+  min-height: calc(100vh - 158px);
+  &.light {
+    background: var(--white);
+  }
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  .auto__container {
+    max-width: 1250px;
+    &.sm {
+      max-width: 1220px;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 40px;
+    line-height: 135%;
+    &.sm {
+      font-size: 35px;
+      line-height: 135%;
+    }
+    &.ex {
+      font-size: 32px;
+      line-height: 135%;
+    }
+  }
+  h2 {
+    font-size: 35px;
+    line-height: 135%;
+    &.sm {
+      font-size: 34px;
+      line-height: 135%;
+    }
+  }
+  h3 {
+    font-size: 32px;
+    line-height: 135%;
+  }
+  h4 {
+    font-size: 28px;
+    line-height: 135%;
+  }
+  h5 {
+    &.sm {
+      font-size: 17px;
+    }
+  }
+  p {
+  }
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .main {
+    padding-top: 85px;
+  }
+}
+// 930px
+@include md-lg {
+  .main {
+    min-height: calc(100vh - 199px);
+  }
+  h5 {
+    &.sm {
+      font-size: 20px;
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 35px;
+    &.sm {
+      font-size: 30px;
+    }
+    &.ex {
+      font-size: 28px;
+    }
+  }
+  h2 {
+    font-size: 30px;
+    &.sm {
+      font-size: 30px;
+    }
+  }
+  h3 {
+    font-size: 28px;
+  }
+  h4 {
+    font-size: 24px;
+    &.sm {
+      font-size: 22px;
+      line-height: 135%;
+    }
+  }
+}
+// 650px
+@include sm-md-extra {
+  .main {
+    min-height: calc(100vh - 360px);
+  }
+}
+// 540px
+@include xsm-sm {
+  .main {
+    padding-top: 78px;
+  }
+  h1 {
+    font-size: 30px;
+    &.sm {
+      font-size: 25px;
+    }
+    &.ex {
+      font-size: 24px;
+    }
+  }
+  h2 {
+    font-size: 25px;
+    &.sm {
+      font-size: 25px;
+    }
+  }
+  h3 {
+    font-size: 24px;
+  }
+  h4 {
+    font-size: 22px;
+    &.sm {
+      font-size: 20px;
+    }
+  }
+  h5 {
+    font-size: 18px;
+    line-height: 135%;
+    &.sm {
+      font-size: 18px;
+      line-height: 135%;
+    }
+  }
+  h6 {
+    font-size: 14px;
+    line-height: 22px;
+    &.title {
+      font-size: 14px;
+      line-height: 20px;
+      padding: 5px 12px;
+    }
+    &.sup {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+  body {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+// 440px
+@include xxsm-xsm {
+  h1 {
+  }
+  h2 {
+  }
+}
+// 390px
+@include xxxsm-xxsm {
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,23 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.foot {
+  padding: 30px 0;
+  &__inner {
+    text-align: center;
+    h1,
+    h2,
+    h3 {
+      color: #429f36;
+      margin-bottom: 15px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    p {
+      color: #0089d0;
+      margin-bottom: 10px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}

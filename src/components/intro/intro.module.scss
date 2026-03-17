@@ -1,0 +1,40 @@
+@use "@/assets/css/components/1-main/mixin.scss" as *;
+.intro {
+  background: linear-gradient(126.67deg, #e0ebee 0.5%, #e0e9ee 100%);
+  padding: 50px 0;
+  &.light {
+    background: #E8F3EB;
+    h6{ 
+      background: #BEDFC7;
+    }
+  }
+  &__inner {
+    &-title {
+      text-align: center;
+      h1,
+      h2 {
+        margin-bottom: 25px;
+      }
+    }
+  }
+}
+// 930px
+@include md-lg {
+  .intro {
+    &__inner {
+      &-title {
+        h1,
+        h2 {
+          margin-bottom: 16px;
+        }
+      }
+    }
+  }
+}
+
+// 540px
+@include xsm-sm {
+  .intro {
+    padding: 40px 0;
+  }
+}
